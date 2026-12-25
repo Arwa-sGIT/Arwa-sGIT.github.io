@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Arwa Saih — Data Analyst apprentice from January 2027, France. SQL, Python, Power BI, Docker, DVC. Data quality and reliability projects.">
+  <title>Arwa Saih — Data Analyst</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">arwa<span aria-hidden="true">.</span>saih</a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-heading">
+      <p class="eyebrow">France · open to alternance from January 2027</p>
+      <h1 id="hero-heading">Hi, I’m Arwa Saih.</h1>
+      <p class="lede">Data Analyst apprentice leaning data engineering — pipelines, automation, and data quality / reliability. I like clean data, honest metrics, and projects that answer a real question.</p>
+      <p class="hero-sub">M2 MSc Data Management &amp; AI for Business (INSEEC), 2026–2027. Energy-sector interest.</p>
+      <ul class="stack" aria-label="Core stack">
+        <li>SQL</li><li>Python</li><li>Power BI</li><li>Docker</li><li>DVC</li>
+      </ul>
+      <p class="hero-actions">
+        <a class="button button-primary" href="#projects">See the projects</a>
+        <a class="button" href="https://github.com/Arwa-sGIT">GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/arwa-saih-">LinkedIn</a>
+      </p>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <p class="section-intro">Small, finished, explainable. Every number below comes from the code in the linked repository — limitations included.</p>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag">Segmentation · churn</p>
+          <h3><a href="https://github.com/Arwa-sGIT/customer-rfm-churn">Customer RFM Segmentation &amp; Churn Risk</a></h3>
+          <p>Which customers drive revenue, which are drifting away, and can churn be spotted before it happens? UCI Online Retail, cleaned and modelled with a leakage-free time split.</p>
+          <ul class="metrics">
+            <li><strong>397,884</strong> clean rows</li>
+            <li><strong>4,338</strong> customers</li>
+            <li>Logistic Regression ROC-AUC <strong>0.738</strong></li>
+          </ul>
+          <p class="card-tools">Python · Pandas · scikit-learn · Power BI-ready outputs</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">ETL · pipeline</p>
+          <h3><a href="https://github.com/Arwa-sGIT/paris-weather-etl-pipeline">Weather ETL Pipeline</a></h3>
+          <p>Open-Meteo API to validated DuckDB / SQL marts: ingestion, assertions, monthly and seasonal aggregates, reproducible runs.</p>
+          <ul class="metrics">
+            <li><strong>731</strong> daily rows, 2023–2024</li>
+            <li><strong>0</strong> missing days</li>
+            <li>Docker + DVC pipeline stages</li>
+          </ul>
+          <p class="card-tools">Python · DuckDB · SQL · Docker · DVC</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">NLP · classification</p>
+          <h3><a href="https://github.com/Arwa-sGIT/nlp-topic-classifier">NLP Topic Classifier</a></h3>
+          <p>TF-IDF topic classification on 20 Newsgroups (graphics, hockey, space, Middle East politics), with a Naive Bayes baseline and error analysis.</p>
+          <ul class="metrics">
+            <li>Accuracy <strong>0.911</strong></li>
+            <li>Macro-F1 <strong>0.911</strong></li>
+            <li>2,341 train / 1,558 test documents</li>
+          </ul>
+          <p class="card-tools">Python · TF-IDF · Logistic Regression</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">Data quality · governance</p>
+          <h3><a href="https://github.com/Arwa-sGIT/Insurance-Data-Quality-Monitor">Insurance Data Quality Monitor</a></h3>
+          <p>Completeness, accuracy and consistency checks across distributed entities, with quality scores and flagged-record drill-through. Synthetic policies with documented, seeded faults.</p>
+          <ul class="metrics">
+            <li><strong>89.46%</strong> of rows pass all checks</li>
+            <li>Weakest entity (East): <strong>76.34%</strong></li>
+            <li>Duplicate rate <strong>1.48%</strong></li>
+          </ul>
+          <p class="card-tools">Python · Pandas · Power BI-ready outputs</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">Risk · dashboard</p>
+          <h3><a href="https://github.com/Arwa-sGIT/01_Banking_Risk_Dashboard">Banking Risk Dashboard</a></h3>
+          <p>Synthetic corporate-banking risk monitoring with watchlist rules and Basel-inspired risk weights — illustrative, not regulatory.</p>
+          <ul class="metrics">
+            <li><strong>49</strong> facilities</li>
+            <li>Watchlist: 19/49 flagged, <strong>38.8%</strong></li>
+            <li>Risk logic covered by tests</li>
+          </ul>
+          <p class="card-tools">JavaScript · React · data visualisation</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <div class="about-grid">
+        <div>
+          <h3>Alternance</h3>
+          <p>Monday–Wednesday in company, Thursday–Friday at school, then full-time in company from February 2027 through September 2027.</p>
+        </div>
+        <div>
+          <h3>Background</h3>
+          <p>Operations, customer relations and compliance at scale — including 500+ cases/week at 110% of productivity target — now pointed at data quality and reliability.</p>
+        </div>
+        <div>
+          <h3>Languages</h3>
+          <ul class="plain-list">
+            <li>English — bilingual, C2 (TOEIC 990)</li>
+            <li>French — fluent, C1</li>
+            <li>Arabic — native</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>Looking for a Data Analyst / Business Analyst alternance in France from January 2027. The fastest way to reach me:</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:arwasaih.01@gmail.com">arwasaih.01@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/arwa-saih-">linkedin.com/in/arwa-saih-</a></li>
+        <li>GitHub: <a href="https://github.com/Arwa-sGIT">github.com/Arwa-sGIT</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Arwa Saih · France · Data Analyst apprentice from January 2027</p>
+  </footer>
+</body>
+</html>
