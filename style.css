@@ -1,4 +1,4 @@
-/* arwa.builds — light, minimal, generous whitespace */
+/* Arwa — light, minimal, generous whitespace */
 :root{
   --white:#fff;--ink:#000;--body:#1a1a1a;--muted:#6e6e73;--faint:#8a8a8e;
   --soft:#f7f7f7;--soft-2:#f2f2f2;--line:#e8e8e8;--blue:#0072de;--blue-dark:#005bb5;
@@ -141,6 +141,24 @@ h2{
 .card-cta .card-tag{color:#7db9f2}
 .card-cta .card-link a{color:#fff}
 
+/* Tech stack toolbox */
+.toolbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem}
+.tool-card{
+  background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.9rem;box-shadow:var(--shadow);
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s var(--ease),background .45s var(--ease);
+}
+.tool-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#dedede;background:#fff}
+.tool-card h3{margin:0 0 1.1rem;color:var(--ink);font-size:1.18rem;letter-spacing:-.015em}
+.pills{list-style:none;display:flex;flex-wrap:wrap;gap:.55rem;padding:0;margin:0}
+.pills li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.92rem;font-weight:600;color:var(--body);
+  transition:border-color .25s var(--ease),transform .25s var(--ease);
+}
+.pills li:hover{border-color:#cfcfcf;transform:translateY(-2px)}
+.tool-note{margin:1.1rem 0 0;color:var(--muted);font-size:.94rem}
+
 /* About / contact / footer */
 .about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem;margin-top:2.4rem}
 .about-grid>div{
@@ -175,8 +193,8 @@ h2{
   .nav-links a{font-size:.9rem}
   .nav-cta{display:none}
   main{padding:0 1.1rem}
-  .cards{grid-template-columns:1fr}
-  .card{padding:1.6rem}
+  .cards,.toolbox{grid-template-columns:1fr}
+  .card,.tool-card{padding:1.6rem}
   .section-soft{border-radius:24px}
   .button{padding:.8rem 1.45rem}
 }
@@ -184,5 +202,5 @@ h2{
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .js .reveal{opacity:1;transform:none}
-  .card:hover,.about-grid>div:hover,.button:hover,.stack li:hover{transform:none}
+  .card:hover,.tool-card:hover,.about-grid>div:hover,.button:hover,.stack li:hover,.pills li:hover{transform:none}
 }
